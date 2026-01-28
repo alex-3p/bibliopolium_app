@@ -1,4 +1,12 @@
-# MANUAL DE USUARIO
+# 📚 Bibliopolium App
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Active-success?style=for-the-badge)
+
+> Sistema de gestión de biblioteca con interfaz gráfica en Java
+
+## 📖 Manual de Usuario
 
 • Al abrir la aplicación nos encontraremos con la siguiente interfaz de usuario, deberá primero iniciar sesión, se han asignado varios roles a los usuarios, los administradores podrán navegar en toda la aplicación, mientras que el usuario cliente solo podrá ver libro, añadir reseñas y visualizarlos.
 
@@ -93,8 +101,22 @@ En esta ventana también podrá eliminar el libro ingresado, o puede ver la tabl
   <img src="img\12.png" width="600" title="hover text">
 </p>
 
+---
 
+## 🛠️ Tecnologías
 
+- **Lenguaje:** Java
+- **GUI:** Swing
+- **Persistencia:** Archivos de texto
 
+## 📝 Licencia
+
+Este proyecto está bajo la licencia MIT. Ver el archivo [LICENSE](LICENSE) para más detalles.
+
+---
+
+<p align="center">
+  Desarrollado con ❤️ por <a href="https://github.com/alex-3p">alex-3p</a>
+</p>
 
 
